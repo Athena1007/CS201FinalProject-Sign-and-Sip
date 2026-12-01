@@ -28,3 +28,5 @@ CS201FianlProjectTeam Member - Chang Keyi Ruanyiyang
           CHOCOLATE,Chocolate
           HOW_MUCH,How Much?
           RECOMMEND,Recommend
+第三版：
+  SignandSip-Cafe-Missions
